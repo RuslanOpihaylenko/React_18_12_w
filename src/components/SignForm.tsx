@@ -39,7 +39,8 @@ setErrors(e);
 return Object.keys(e).length === 0;
 };
 const submit = () => {
-if (validate()) alert("Success");
+if (validate()) alert(login + " " + email
+    + " " + gender + " " + country);
 };
 
 
